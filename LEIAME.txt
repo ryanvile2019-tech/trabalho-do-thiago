@@ -1,0 +1,1 @@
+tive várias complicações ao fazer o código, dentre eles refazer o código inteiro por problemas de compatibilidade da equipe. As coisas removidas foram: banco de dados, interfaces de colocar id, limitadores de poder de time, dentre outros. Considere isso.
